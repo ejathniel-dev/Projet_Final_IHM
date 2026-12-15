@@ -7,7 +7,7 @@ Projet final du module **Interface Homme-Machine (IHM)** — Cycle ingénieur Se
 
 ## 👥 Équipe
 * **Groupe :** Groupe 4
-* **Membres :** Dipanga EDWARD, MESMEY ANGE AIME, NKORONA TONY JOSH
+* **Membres :** Dipanga EDWARD, MESMEY ANGE AIME, NKOROUNA TONY JOSH
 
 ## 📋 Tâches métier couvertes
 * **T1 :** Réaliser une opération
